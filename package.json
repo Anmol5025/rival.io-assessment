@@ -1,0 +1,18 @@
+{
+  "name": "api-log-analyzer",
+  "version": "1.0.0",
+  "description": "Serverless function for analyzing and optimizing API usage patterns",
+  "main": "main.js",
+  "scripts": {
+    "test": "jest --coverage --testPathIgnorePatterns=test_performance.js",
+    "test:watch": "jest --watch --testPathIgnorePatterns=test_performance.js",
+    "test:performance": "node tests/test_performance.js",
+    "test:all": "npm test && npm run test:performance"
+  },
+  "keywords": ["api", "analytics", "serverless", "monitoring"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
